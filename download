@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (任意:実データをリポジトリに含めない場合)
+*.xlsx
+*.xls
+*.csv
+!sample_*.csv
+!sample_*.xlsx
+
+# Logs
+*.log
